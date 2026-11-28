@@ -5,8 +5,6 @@
 
 I study Computer Science at Prince Musaid bin Abdulrahman University and Software Engineering at Holberton School. Most of what I write is Python and C. I like backend work and the systems underneath it, and lately AI agents: my latest project runs three of them on a local model to write and review study guides.
 
-I'm looking for junior software engineering roles.
-
 ## Education
 
 **Prince Musaid bin Abdulrahman University** · Computer Science<br>
